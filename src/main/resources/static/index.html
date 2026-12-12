@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>SportBnb — Find sports venues</title>
+    <link rel="stylesheet" href="/styles.css?v=4">
+</head>
+<body>
+    <header class="container topbar">
+        <a class="brand" href="/">SportBnb</a>
+        <nav aria-label="Main navigation">
+            <a href="/" aria-current="page">Home</a>
+            <a href="/venues.html">Venues</a>
+            <a href="/reservations.html">My bookings</a>
+        </nav>
+        <div class="account">
+            <a href="/login.html">Log in</a>
+            <a class="button" href="/register.html">Sign up</a>
+        </div>
+    </header>
+    <main>
+        <section class="hero">
+            <div class="container">
+                <h1>Find your next<br>place to play<span>.</span></h1>
+                <p>Discover sports venues in Bratislava and Trnava.</p>
+                <form action="/venues.html" method="get" class="search" role="search">
+                    <label>
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/>
+                            <circle cx="12" cy="10" r="2.7"/>
+                        </svg>
+                        <span>City</span>
+                        <select name="city">
+                            <option value="">All cities</option>
+                            <option value="Bratislava">Bratislava</option>
+                            <option value="Trnava">Trnava</option>
+                        </select>
+                    </label>
+                    <label>
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <circle cx="12" cy="12" r="9.5"/>
+                            <path d="M3 9a11 11 0 0 0 12-6M9 21a11 11 0 0 1 12-6"/>
+                        </svg>
+                        <span>Sport</span>
+                        <select name="sport">
+                            <option value="">All sports</option>
+                            <option value="tenis">Tennis</option>
+                            <option value="basketbal">Basketball</option>
+                            <option value="volejbal">Volleyball</option>
+                            <option value="futbal">Football</option>
+                        </select>
+                    </label>
+                    <button class="button" type="submit">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <circle cx="10.5" cy="10.5" r="7.5"/>
+                            <path d="m16 16 5 5"/>
+                        </svg>
+                        Search
+                    </button>
+                </form>
+            </div>
+        </section>
+        <section class="container sports">
+            <div class="section-title">
+                <h2>Browse by sport</h2>
+                <a class="navigation-link" href="/venues.html">View all venues <span aria-hidden="true">→</span></a>
+            </div>
+            <div class="grid">
+                <a class="card tenis" href="/venues.html?sport=tenis">Tennis</a>
+                <a class="card basketbal" href="/venues.html?sport=basketbal">Basketball</a>
+                <a class="card volejbal" href="/venues.html?sport=volejbal">Volleyball</a>
+                <a class="card futbal" href="/venues.html?sport=futbal">Football</a>
+            </div>
+        </section>
+    </main>
+</body>
+</html>

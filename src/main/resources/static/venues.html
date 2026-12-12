@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Venues — SportBnb</title>
+    <link rel="stylesheet" href="/styles.css?v=2">
+    <script src="/app.js?v=3" defer></script>
+</head>
+<body>
+    <header class="container topbar">
+        <a class="brand" href="/">SportBnb</a>
+        <nav aria-label="Main navigation">
+            <a href="/">Home</a>
+            <a href="/venues.html" aria-current="page">Venues</a>
+            <a href="/reservations.html">My bookings</a>
+        </nav>
+        <div class="account">
+            <a href="/login.html">Log in</a>
+            <a class="button" href="/register.html">Sign up</a>
+        </div>
+    </header>
+    <main class="container catalog">
+        <div class="section-title">
+            <h1>Venues</h1>
+            <a class="navigation-link" href="/">Change search</a>
+        </div>
+        <p id="filters"></p>
+        <p role="status">Loading venues…</p>
+        <div class="grid" id="venues"></div>
+        <template id="venue-card">
+            <article>
+                <img alt="">
+                <div>
+                    <p></p>
+                    <h2></h2>
+                    <a class="button">Details</a>
+                </div>
+            </article>
+        </template>
+    </main>
+</body>
+</html>

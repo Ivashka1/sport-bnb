@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Venue details — SportBnb</title>
+    <link rel="stylesheet" href="/styles.css?v=5">
+    <script src="/app.js?v=3" defer></script>
+    <script src="/booking.js" defer></script>
+</head>
+<body>
+    <header class="container topbar">
+        <a class="brand" href="/">SportBnb</a>
+        <nav aria-label="Main navigation">
+            <a href="/">Home</a>
+            <a href="/venues.html" aria-current="true">Venues</a>
+            <a href="/reservations.html">My bookings</a>
+        </nav>
+        <div class="account">
+            <a href="/login.html">Log in</a>
+            <a class="button" href="/register.html">Sign up</a>
+        </div>
+    </header>
+    <main class="container catalog">
+        <a class="navigation-link" id="back" href="/venues.html">← Back to results</a>
+        <p role="status">Loading venue…</p>
+        <section id="venue" hidden>
+            <h1></h1>
+            <p id="location"></p>
+            <div class="gallery"></div>
+            <div class="venue-layout">
+                <div>
+                    <h2>About the venue</h2>
+                    <p id="description"></p>
+                    <section class="venue-hours" aria-labelledby="hours-title">
+                        <h2 id="hours-title">Opening hours</h2>
+                        <dl>
+                            <dt>Demo schedule · Every day</dt>
+                            <dd id="venue-hours"></dd>
+                        </dl>
+                        <p>Bratislava local time</p>
+                    </section>
+                </div>
+                <section class="booking-panel" aria-labelledby="booking-title">
+                    <h2 id="booking-title">Choose a booking time</h2>
+                    <div class="calendar-header">
+                        <button id="previous-month" type="button" aria-label="Previous month">‹</button>
+                        <h3 id="calendar-month" aria-live="polite"></h3>
+                        <button id="next-month" type="button" aria-label="Next month">›</button>
+                    </div>
+                    <table class="calendar" aria-labelledby="calendar-month">
+                        <thead>
+                            <tr>
+                                <th scope="col" abbr="Monday">Mon</th>
+                                <th scope="col" abbr="Tuesday">Tue</th>
+                                <th scope="col" abbr="Wednesday">Wed</th>
+                                <th scope="col" abbr="Thursday">Thu</th>
+                                <th scope="col" abbr="Friday">Fri</th>
+                                <th scope="col" abbr="Saturday">Sat</th>
+                                <th scope="col" abbr="Sunday">Sun</th>
+                            </tr>
+                        </thead>
+                        <tbody id="calendar-days"></tbody>
+                    </table>
+                    <form id="booking-form">
+                        <p id="selected-date" aria-live="polite"></p>
+                        <div class="booking-times">
+                            <label>Start time <select id="starts-at" required disabled></select></label>
+                            <label>End time <select id="ends-at" required disabled></select></label>
+                        </div>
+                        <button class="button" type="submit" disabled>Preview booking</button>
+                        <p id="booking-preview" role="status"></p>
+                    </form>
+                </section>
+            </div>
+        </section>
+    </main>
+    <dialog aria-label="Venue photo">
+        <form method="dialog">
+            <button aria-label="Close photo">×</button>
+        </form>
+        <img alt="">
+    </dialog>
+</body>
+</html>

@@ -1,0 +1,83 @@
+[
+    {
+        "id": 1,
+        "name": "TKP Nobelko",
+        "city": "Bratislava",
+        "sport": "tenis",
+        "address": "Nobelovo námestie 6",
+        "description": "This Petržalka tennis club has five clay courts. An inflatable dome covers four of them in winter. Two smaller courts are designed for children learning to play.",
+        "photos": [
+            { "file": "nobelko-1.jpg", "alt": "Clay tennis court beside the apartment buildings in Petržalka" },
+            { "file": "nobelko-2.jpg", "alt": "View across the net towards the neighbouring clay courts" },
+            { "file": "nobelko-3.jpg", "alt": "Aerial view of the courts at TKP Nobelko" }
+        ],
+        "sources": [
+            { "name": "TK Petržalka", "url": "https://www.tkp.sk/sportoviska/nobelko-petrzalka" },
+            { "name": "Tenisové kurty Bratislava", "url": "https://www.tenisovekurtybratislava.sk/#kurty" }
+        ]
+    },
+    {
+        "id": 2,
+        "name": "Mestská športová hala Pionierska",
+        "city": "Bratislava",
+        "sport": "basketbal",
+        "address": "Pionierska 16",
+        "description": "This indoor training hall in Nové Mesto has a 36 × 21 m playing area with an 8 m ceiling. The basketball court has a synthetic sports floor and changing rooms alongside the hall.",
+        "photos": [
+            { "file": "pionierska-1.jpg", "alt": "Centre circle and red court markings inside Pionierska" },
+            { "file": "pionierska-2.jpg", "alt": "Basketball hoop with a shot clock above the backboard" },
+            { "file": "pionierska-3.jpg", "alt": "Steps and ramp leading to the sports hall entrance" }
+        ],
+        "sources": [
+            { "name": "City of Bratislava", "url": "https://www.bratislava.sk/vzdelavanie-a-volny-cas/starz/prevadzky-sportoviska/mestska-sportova-hala-pionierska" }
+        ]
+    },
+    {
+        "id": 3,
+        "name": "Športová hala Mladosť",
+        "city": "Bratislava",
+        "sport": "volejbal",
+        "address": "Trnavská 39",
+        "description": "The indoor hall at Mladosť hosts volleyball, handball and basketball. The stands around the court seat about 500 spectators.",
+        "photos": [
+            { "file": "mladost-1.jpg", "alt": "Indoor court and spectator stands at Mladosť" },
+            { "file": "mladost-2.jpg", "alt": "Sideline view across the wooden floor of the hall" },
+            { "file": "mladost-3.jpg", "alt": "Exterior of the Mladosť sports complex" }
+        ],
+        "sources": [
+            { "name": "Športoviská.sk", "url": "https://www.sportoviska.sk/sportovisko/sportova-hala-mladost-volejbal-bratislava/" }
+        ]
+    },
+    {
+        "id": 4,
+        "name": "ZŠ Kornela Mahra",
+        "city": "Trnava",
+        "sport": "futbal",
+        "address": "Kornela Mahra 11",
+        "description": "An oval running track surrounds the outdoor football pitch at this school sports complex. The pitch has artificial turf, benches along the sides and a small tiered seating area at the north end.",
+        "photos": [
+            { "file": "kornela-mahra-1.jpg", "alt": "Artificial turf and halfway line on the school football pitch" },
+            { "file": "kornela-mahra-2.jpg", "alt": "Overhead view of the football pitch and running track" },
+            { "file": "kornela-mahra-3.jpg", "alt": "Running track beside the fenced football pitch" }
+        ],
+        "sources": [
+            { "name": "City of Trnava", "url": "https://www.trnava.sk/aktualita/14829/skolsky-areal-na-kornela-mahra-je-dokonceny" }
+        ]
+    },
+    {
+        "id": 5,
+        "name": "TC EMPIRE Trnava",
+        "city": "Trnava",
+        "sport": "tenis",
+        "address": "Jána Hajdóczyho 11",
+        "description": "The tennis academy has indoor courts and outdoor clay courts. The venue hosts international tournaments, including the EMPIRE Tennis Tour.",
+        "photos": [
+            { "file": "empire-1.jpg", "alt": "Blue indoor tennis courts at TC EMPIRE" },
+            { "file": "empire-2.jpg", "alt": "Clay court surrounded by green windscreens" },
+            { "file": "empire-3.jpg", "alt": "Indoor court under the arched roof of the tennis hall" }
+        ],
+        "sources": [
+            { "name": "TC EMPIRE Trnava", "url": "https://tcempire.sk/" }
+        ]
+    }
+]
